@@ -1,0 +1,153 @@
+Senior Generative AI Engineer
+LLM Applications | RAG Systems | AI Platforms | Python | LangChain | Vector Databases | Cloud AI
+
+Name: Ashwitha Vakiti
+Email: rashwitha79@gmail.com        
+Phone:+1(503)451-3609 
+Linkedin:  www.linkedin.com/in/ashhwithareddy                                                                  
+
+PROFESSIONAL SUMMARY:
+Delivered enterprise-grade AI platforms leveraging LLMs and RAG systems, improving decision-making efficiency by 30–40% and enabling real-time insights from large-scale unstructured data.
+•	Senior Generative AI Engineer with 10+ years of experience architecting and delivering production-grade LLM applications and AI platforms across finance and healthcare domains.
+•	Designed and deployed scalable LLM solutions (GPT, LLaMA, Claude) using RAG architectures, LangChain, and prompt engineering, significantly improving contextual accuracy and user experience.
+•	Architected high-performance semantic search and knowledge retrieval systems using vector databases (FAISS, Pinecone, Chroma) and hybrid search, enhancing information discovery and reducing response latency.
+•	Engineered robust AI microservices and APIs using Python, FastAPI, Flask, enabling seamless integration of AI capabilities into enterprise systems.
+•	Built scalable data pipelines and distributed processing systems using Python, Apache Spark, SQL, supporting large-scale data processing and real-time analytics.
+•	Implemented end-to-end MLOps and cloud-native architectures using AWS, Docker, Kubernetes, CI/CD, ensuring reliable deployment, monitoring, and scalability of AI solutions.
+•	Optimized LLM performance, inference speed, and cost efficiency using GPU acceleration (CUDA), distributed computing, and prompt optimization, reducing latency and operational overhead.
+•	Led development of AI-driven applications and intelligent workflows, enabling automation of document processing, conversational AI, and enterprise knowledge systems.
+•	Collaborated with cross-functional teams to translate business requirements into scalable AI solutions, driving adoption and delivering measurable business impact.
+TECHNICAL SKILLS:
+
+Languages	Python, SQL, R, Java, JavaScript, TypeScript, C, C++, HTML, CSS
+Generative AI & LLMs	LLMs, RAG (Retrieval-Augmented Generation), Prompt Engineering, LLM Fine-tuning (LoRA/QLoRA/PEFT), LangChain, LangSmith, Hugging Face Transformers, Embeddings, Semantic Search, Vector Databases (FAISS, Pinecone, Chroma)
+AI / Machine Learning	Supervised & Unsupervised Learning, Feature Engineering, Model Evaluation, Hyperparameter Tuning, Ensemble Methods (XGBoost, LightGBM), Model Monitoring, Experiment Tracking
+NLP
+	BERT, GPT, T5, NER, Text Classification, Summarization, Sentiment Analysis, Tokenization, Transformers, Word Embeddings (Word2Vec, GloVe)
+Frameworks & Libraries	PyTorch, TensorFlow, Scikit-learn, Keras, SpaCy, NLTK, FastAPI, Flask, Django
+Data Engineering & Big Data	Apache Spark, Databricks, Kafka, Hadoop, Hive, Scala
+Cloud & MLOps	AWS (SageMaker, Bedrock, Lambda, S3, EC2), Azure AI, GCP Vertex AI, Docker, Kubernetes, CI/CD, Distributed Training, GPU Acceleration (CUDA)
+Databases & Storage	Snowflake, PostgreSQL, MySQL, MongoDB, SQL Server, Redshift, Teradata
+BI / Analytics Tools	Tableau, Power BI, SAS, Stata
+Operating Systems	Windows, Linux, Mac OS
+
+
+PROFESSIONAL EXPERIENCE:
+
+Edward Jones – St. Louis, Missouri                                                                                            Oct 2024 – Present
+Senior Generative AI Engineer
+Project: AI-Powered Financial Advisor Knowledge & Client Insight Platform
+Developed an enterprise-grade advisor enablement platform that leverages Generative AI, semantic retrieval, and LLM-driven workflows to transform financial data, research content, and client interactions into actionable insights through an intuitive application..
+Responsibilities:
+•	Spearheaded the design and development of a next-generation AI-powered wealth advisory platform leveraging Python, ReactJS, and microservices architecture, enabling financial advisors to derive real-time insights from portfolios, research data, and client interactions. 
+•	Architected a high-performance, interactive front-end using ReactJS, TypeScript, Redux, delivering intuitive dashboards and AI-driven recommendations, reducing manual analysis time by over 30%. 
+•	Engineered scalable backend services using Python (FastAPI, Flask), implementing modular microservices to orchestrate complex AI workflows and securely integrate financial systems. 
+•	Built advanced RAG-based knowledge systems using LangChain, GPT-4, Hugging Face, and FAISS, significantly improving contextual search accuracy and response relevance across large unstructured datasets. 
+•	Designed hybrid retrieval frameworks combining vector embeddings and keyword-based ranking, optimizing search precision and reducing latency for enterprise-scale document discovery. 
+•	Integrated multi-cloud LLM ecosystems using OpenAI GPT models and Google Vertex AI, enabling conversational AI, automated summarization, and intelligent advisory assistance. 
+•	Applied advanced prompt engineering, prompt chaining, and reasoning optimization techniques, reducing hallucinations and enhancing the reliability of LLM-generated outputs. 
+•	Developed robust LLM evaluation and feedback pipelines incorporating human-in-the-loop validation and performance metrics to continuously improve model quality. 
+•	Optimized inference performance using GPU acceleration (CUDA/NVIDIA) and distributed processing techniques, enabling low-latency, real-time AI responses. 
+•	Built enterprise-grade MLOps pipelines using AWS SageMaker, Lambda, Step Functions, Docker, automating model training, deployment, and monitoring workflows. 
+•	Designed and implemented secure, scalable APIs using REST, OAuth2, JWT, ensuring compliance with financial data security standards. 
+•	Developed intelligent transcript processing pipelines using AWS Transcribe, NLP, and GPT-based summarization, transforming advisor-client conversations into actionable insights. 
+•	Architected containerized and cloud-native deployments using Docker, Kubernetes, AWS ECS, enabling scalability, resilience, and efficient resource utilization. 
+•	Engineered real-time data ingestion and streaming pipelines using Apache Kafka, Python, AWS Lambda, processing high-volume financial transactions and activity data. 
+•	Designed and optimized data storage solutions using PostgreSQL, DynamoDB, MongoDB, Snowflake, supporting efficient management of structured data, embeddings, and analytical datasets. 
+•	Built advanced analytics and reporting layers using ReactJS, Power BI, REST APIs, enabling data-driven decision-making for advisors and stakeholders. 
+•	Improved system scalability and performance using Redis caching, asynchronous processing, and event-driven architecture, supporting high concurrency workloads. 
+•	Implemented end-to-end observability using AWS CloudWatch, Prometheus, Grafana, ensuring system health, performance monitoring, and proactive issue resolution. 
+•	Developed intelligent conversational agents using LangChain agents, GPT-4, and vector search, enabling natural language interaction for financial advisory use cases. 
+•	Collaborated with cross-functional teams in Agile/Scrum environments, leveraging JIRA, Git, CI/CD pipelines, delivering scalable and production-ready enterprise AI solutions. 
+Environment: Python, FastAPI, Flask, ReactJS, TypeScript, LangChain, GPT-4, Hugging Face, FAISS, RAG, Apache Kafka, AWS (SageMaker, Lambda, Step Functions, ECS, S3), Google Vertex AI, Docker, Kubernetes, PostgreSQL, DynamoDB, MongoDB, Snowflake, Redis, Power BI, Prometheus, Grafana, CloudWatch, CI/CD, NLP, Machine Learning, Data Engineering
+
+Northwell Health– New Hyde Park, NY                                                                            May 2022 -  Sept 2024
+Senior Data Engineer | AI & Machine Learning
+Project: AI-Powered Clinical Document Intelligence & Patient Risk Analytics Platform
+Built a data-intensive healthcare intelligence platform designed to process high-volume clinical data streams, transform unstructured medical content into structured insights, and enable predictive analytics for patient risk stratification and decision support.
+
+Responsibilities:
+•	Established a unified data processing architecture using Python and Apache Spark to address fragmentation across EHR systems, enabling seamless ingestion and consolidation of high-volume clinical data. 
+•	Designed distributed data pipelines using PySpark and AWS S3 to handle large-scale healthcare datasets, significantly improving processing efficiency and reducing data latency by 40%, ensuring timely availability of insights. 
+•	Implemented backend services using FastAPI and Flask to expose processed clinical data and ML outputs, enabling downstream applications to consume insights through scalable and secure APIs. 
+•	Built reusable Python-based ETL frameworks using Pandas and NumPy to standardize transformation of raw medical data into structured, analytics-ready formats. 
+•	Applied advanced NLP techniques using SpaCy, NLTK, and Transformers to extract meaningful clinical entities and relationships from physician notes, enabling deeper understanding of patient conditions. 
+•	Engineered a semantic search layer using LangChain, FAISS, and embeddings to solve inefficiencies in document retrieval, improving search relevance and accessibility of clinical knowledge by 30%. 
+•	Fine-tuned domain-specific models using LLaMA, LoRA, and PyTorch to improve accuracy in medical text classification, supporting more reliable downstream predictions. 
+•	Developed predictive models using Scikit-learn and XGBoost to identify high-risk patients, enabling early intervention strategies and improving patient outcome insights. 
+•	Leveraged Databricks and distributed computing to scale feature engineering and model training processes, ensuring performance across large and complex healthcare datasets. 
+•	Designed automated ML pipelines using AWS SageMaker, Lambda, and Step Functions to streamline model lifecycle management and ensure consistent deployment of updated models. 
+•	Adopted a microservices architecture using Flask and Docker to decouple ML components, enabling scalability, maintainability, and independent service deployment. 
+•	Structured healthcare data storage using PostgreSQL and Snowflake, applying dimensional modeling techniques to support efficient querying and analytics. 
+•	Delivered interactive dashboards using Power BI and ReactJS to provide clinicians with real-time visibility into patient risk scores and clinical trends. 
+•	Implemented robust data quality and validation frameworks to ensure consistency, completeness, and accuracy of healthcare datasets. 
+•	Secured APIs using JWT and API Gateway to ensure safe and compliant data access aligned with healthcare standards. 
+•	Established monitoring pipelines using AWS CloudWatch to track system health, pipeline performance, and model accuracy in production environments. 
+•	Optimized workflows using parallel processing and distributed computing, improving overall system scalability and responsiveness. 
+•	Automated deployment processes using Docker, Jenkins, and CI/CD pipelines, ensuring reliable and repeatable releases. 
+Environment: Python, PySpark, Apache Spark, Databricks, Pandas, NumPy, FastAPI, Flask, REST APIs, Hugging Face, LLaMA, LangChain, FAISS, AWS (S3, SageMaker, Lambda, Step Functions), PostgreSQL, Snowflake, Power BI, ReactJS, Docker, Jenkins, CloudWatch, Machine Learning, NLP, Data Engineering
+First Republic Bank – San Francisco, California                                                        Aug  2019 –  May 2022
+Data & ML Engineer 
+Project: AI-Powered Credit Risk & Fraud Detection Platform
+Built a real-time financial risk intelligence platform to address delayed fraud detection and fragmented transaction analysis, enabling proactive identification of high-risk activities and improving decision-making across credit and fraud operations.
+
+Responsibilities:
+
+•	Designed a real-time analytics platform using Python, ReactJS, and REST APIs to eliminate delays in fraud detection, enabling analysts to monitor credit exposure and suspicious activities with immediate visibility. 
+•	Developed interactive dashboards using ReactJS and Redux to unify customer risk profiles, anomaly patterns, and transaction behaviors, improving investigation efficiency and reducing manual effort. 
+•	Architected scalable backend services using Python (FastAPI, Flask) to process high-volume financial transactions and orchestrate distributed risk evaluation workflows. 
+•	Built fraud detection and risk scoring models using Scikit-learn, XGBoost, Random Forest, Logistic Regression, and SVM, improving detection accuracy and reducing false positives by 28%. 
+•	Engineered data enrichment pipelines using Pandas, NumPy, and SciPy to extract behavioral patterns from transaction data, strengthening predictive model performance. 
+•	Established high-throughput ingestion frameworks using Python, SQL, AWS S3, and RDS to consolidate structured and semi-structured financial data into a centralized pipeline. 
+•	Designed scalable transformation pipelines using SQL, Python, and Snowflake, converting raw transaction data into clean, analytics-ready datasets for downstream modeling. 
+•	Modeled enterprise data structures using Snowflake Schema, Star Schema, and ERwin, enabling efficient analytics, reporting, and ML feature reuse. 
+•	Developed secure API layers using Flask, REST APIs, OAuth2, and JWT, ensuring compliant and reliable integration with banking systems. 
+•	Streamlined ML lifecycle workflows using AWS SageMaker, Docker, and CI/CD, enabling automated training, validation, and deployment of models. 
+•	Implemented anomaly detection using time-series analysis and ML techniques, reducing fraud response time and improving detection efficiency by 35%. 
+•	Delivered reporting solutions using Power BI and Tableau, translating complex risk metrics into actionable insights for stakeholders. 
+•	Established data validation and observability frameworks using Python, SQL, and AWS CloudWatch, ensuring data accuracy, pipeline reliability, and system stability. 
+•	Optimized processing performance through indexing, partitioning, and distributed computing, supporting high-volume transaction workloads. 
+•	Automated deployments using Docker and CI/CD pipelines, ensuring consistent and reliable release cycles. 
+•	Collaborated with cross-functional teams in Agile environments, translating business requirements into scalable data engineering and ML solutions.
+
+Environment: Python, FastAPI, Flask, ReactJS, Redux, REST APIs, Scikit-learn, XGBoost, Random Forest, SVM, Pandas, NumPy, SciPy, SQL, Snowflake, ERwin, AWS (S3, RDS, SageMaker), Docker, Power BI, Tableau, CloudWatch, ETL, Machine Learning, Data Engineering
+
+Carter’s, Inc. – Atlanta, Georgia                                                                                          Jan 2017 – July 2019
+Senior Data Engineer    
+Project: Enterprise Retail Customer Analytics & Demand Forecasting Platform
+Built a data-driven retail intelligence platform to address inventory inefficiencies, fragmented customer insights, and demand unpredictability by transforming raw transactional data into actionable forecasting and behavioral analytics.
+
+Responsibilities:
+•	Transformed disconnected retail data into a centralized decision layer using Python, SQL, and Hadoop, enabling business teams to make faster, data-backed inventory and merchandising decisions. 
+•	Engineered incremental data pipelines to continuously capture sales and inventory changes, ensuring near real-time visibility into product performance across stores and channels. 
+•	Designed demand forecasting models using time-series techniques and machine learning, enabling proactive inventory planning and reducing excess stock and stockouts by 30%. 
+•	Developed customer segmentation frameworks using ML algorithms to uncover purchasing behavior patterns, enabling targeted promotions and improving campaign effectiveness. 
+•	Built data standardization layers using Pandas and NumPy to resolve inconsistencies across retail datasets, improving downstream analytics reliability. 
+•	Identified seasonal and regional demand shifts through exploratory analysis, enabling business teams to align inventory strategies with real-world buying trends. 
+•	Applied NLP-based sentiment analysis on customer feedback to influence product design and assortment decisions, bridging the gap between customer voice and merchandising strategy. 
+•	Designed scalable analytical data models using Star and Snowflake schemas, enabling efficient slicing of sales, inventory, and customer dimensions. 
+•	Delivered self-service analytics dashboards using Tableau and Power BI, empowering non-technical users to independently analyze performance and trends. 
+•	Built data quality enforcement mechanisms to detect anomalies, missing values, and inconsistencies early in the pipeline, ensuring trust in business reporting. 
+•	Optimized large-scale data processing by restructuring queries and leveraging distributed computation, reducing batch processing time by 35%. 
+•	Re-architected ETL workflows to support scalability and reusability, minimizing pipeline failures and improving maintainability across environments. 
+•	Enabled cross-functional decision-making by translating complex datasets into clear insights for inventory planning, pricing strategies, and demand forecasting. 
+•	Partnered with business and analytics teams in Agile setups to ensure solutions directly aligned with retail KPIs and operational goals. 
+•	Built a future-ready data foundation that supported expansion into advanced analytics and forecasting use cases without rework.
+Environment: Python, SQL, Pandas, NumPy, Scikit-learn, Hadoop, Hive, Tableau, Power BI, NLTK, Matplotlib, Seaborn, AWS (S3, EC2), ETL, Star Schema, Snowflake Schema, Agile/Scrum
+CitiusTech - Mumbai, Maharashtra                                                                                Aug 2015 – Dec 2016
+Data Engineer
+Project: Insurance Customer Risk & Policy Retention Analytics Platform
+Developed an enterprise Insurance Risk Analytics and Customer Retention Platform to analyze policyholder behavior, identify churn risk, detect claim anomalies, and deliver actionable insights through data engineering pipelines, machine learning models, and business intelligence dashboards.
+Responsibilities:
+•	Developed data processing pipelines using Python and SQL to analyze large insurance datasets including policy records, claims data, and customer information.
+•	Performed data cleansing, validation, and preprocessing using Python, Pandas, and NumPy to ensure consistency and accuracy of insurance datasets.
+•	Conducted exploratory data analysis (EDA) using Pandas, Matplotlib, and statistical analysis techniques to identify patterns in policy lapse, claims activity, and customer behavior.
+•	Built predictive models using Scikit-learn, including Logistic Regression, Decision Trees, and Random Forest, to identify policyholders at risk of churn.
+•	Applied feature engineering techniques such as normalization, encoding, and transformation using Python and Pandas to improve machine learning model performance.
+•	Developed customer segmentation models using K-Means clustering to group policyholders based on behavior and risk factors for targeted retention strategies.
+•	Evaluated model performance using ROC-AUC, precision, recall, and confusion matrix metrics to ensure reliable prediction results.
+•	Designed dimensional data models using Star Schema to support reporting and analytics requirements.
+•	Created interactive dashboards and reports using Tableau and Power BI to present policy trends, risk metrics, and retention insights to business stakeholders.
+•	Implemented SQL queries and ETL processes to extract and transform insurance data for analytics and reporting purposes.
+•	Automated routine data quality checks and validation processes using Python scripts and SQL queries to maintain reliable datasets.
+Environment: Python, SQL, Pandas, NumPy, Scikit-learn, Machine Learning, ETL, Tableau, Power BI, Data Warehousing, Star Schema, Statistical Analysis
